@@ -114,7 +114,7 @@ def render_engine2_frame(t: float, event_t: float, show_char: bool, char_scale: 
         is_alert=failed,
     )
     return np.array(img)
-  def render_throttle_frame(
+    def render_throttle_frame(
     t: float, event_t: float, show_char: bool, char_scale: float, char_pose: str
 ) -> np.ndarray:
     img = Image.new("RGB", (W, H), (11, 23, 42))
@@ -234,5 +234,4 @@ def render_mp4(
     finally:
         writer.close()
     return out_path
-  
-      
+        
